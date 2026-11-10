@@ -1,0 +1,22 @@
+**Backend docs**
+
+- [Overview](Home)
+- [Architecture](Architecture)
+- [API](API)
+- [Data model](Data-model)
+- [Authentication](Authentication)
+- [Configuration and local development](Configuration-and-local-development)
+- [Operations](Operations)
+- [Features](Features)
+  - [Posts, comments and media](Posts-comments-and-media)
+  - [Discord, Weekly and Hunts](Discord-Weekly-and-Hunts)
+  - [Party Finder](Party-Finder)
+  - [Market History](Market-History)
+  - [Events and Venues](Events-and-Venues)
+  - [The Waking Sands](The-Waking-Sands)
+  - [Notifications and live updates](Notifications-and-live-updates)
+  - [Duty Roulette and game data](Duty-Roulette-and-game-data)
+  - [Fight planner](Fight-planner)
+  - [Admin](Admin)
+
+[everise.dev/docs/backend/](https://everise.dev/docs/backend/) · [Site guide](https://everise.dev/guide/)
